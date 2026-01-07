@@ -1,0 +1,22 @@
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.piatto {
+  width: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.piatto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.piatto h3, .piatto p {
+  padding: 10px;
+}

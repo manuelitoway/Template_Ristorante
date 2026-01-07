@@ -1,0 +1,31 @@
+.chi-siamo {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.chi-siamo-contenuto {
+  display: flex;
+  flex-direction: row; /* Posiziona gli elementi da sinistra a destra */
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+.chi-siamo img {
+  width: 70%; 
+  max-width: 100%; /* Controlla la dimensione dell'immagine a sinistra */
+  border-radius: 10px;
+  float: none; /* Assicurati che il float sia rimosso */
+}
+
+
+.chi-siamo .testo {
+  flex: 1;
+}
+
+.chi-siamo p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
